@@ -96,7 +96,7 @@ def highlights() -> str:
     width, height = 900, 190
     cards = [
         ("6+", "anos", "produtos digitais e\nsistemas críticos"),
-        ("-70%", "tempo", "relatórios e consultas\nSQL Server (EOS)"),
+        ("min → s", "relatórios", "e consultas\nSQL Server (EOS)"),
         ("100%", "automático", "pedidos, faturamento\ne estoque (Blump)"),
         ("h → min", "deploy", "CI/CD no\nAzure DevOps"),
     ]
@@ -111,7 +111,7 @@ def highlights() -> str:
         body.append(f'<text x="{x + 18:.1f}" y="112" fill="{GREEN}" font-size="12">{escape(unit)}</text>')
         for j, line in enumerate(desc.split("\n")):
             body.append(f'<text x="{x + 18:.1f}" y="{136 + j * 16}" fill="{MUTED}" font-size="12">{escape(line)}</text>')
-    return _svg(width, height, body, title="Destaques: 6+ anos, -70% tempo de relatórios, 100% automação de pedidos, deploy de horas para minutos")
+    return _svg(width, height, body, title="Destaques: 6+ anos, relatórios SQL Server de minutos para segundos, 100% automação de pedidos, deploy de horas para minutos")
 
 
 def stack() -> str:
@@ -149,13 +149,13 @@ def about() -> str:
     pt = (
         "Engenheiro de Software Sênior com 6 anos em produtos digitais e sistemas críticos. "
         "Atuo de ponta a ponta com .NET, arquitetura distribuída, integrações, dados e IA aplicada. "
-        "Passei pela iBR Software modernizando o ERP, estruturando o módulo Financeiro e construindo "
+        "Passei pela iBR Tecnologia modernizando o ERP, estruturando o módulo Financeiro e construindo "
         "análise de risco com machine learning."
     )
     en = (
         "Senior Software Engineer with 6 years building digital products and mission-critical systems. "
         "End-to-end work with .NET, distributed architecture, integrations, data and applied AI. "
-        "At iBR Software I modernized the ERP, built the Finance module and a machine learning "
+        "At iBR Tecnologia I modernized the ERP, built the Finance module and a machine learning "
         "risk-analysis pipeline."
     )
     body: list[str] = []
@@ -174,7 +174,7 @@ def about() -> str:
 CAREER = [
     (
         "Abr 2026 → Nov 2026",
-        "iBR Software",
+        "iBR Tecnologia",
         "★ Destaque do mês · Out/2026",
         "Modernização do ERP em arquitetura distribuída (.NET), novo módulo Financeiro (contas a pagar/receber, baixas, plano de contas, centros de custo), cutover com reconciliação, idempotência e feature flags, pipeline de ML para risco financeiro.",
         "ERP modernization on distributed .NET, new Finance module, cutover with reconciliation and idempotency, ML pipeline for financial risk.",
@@ -187,21 +187,21 @@ CAREER = [
         "Led the full ERP migration and monolith-to-.NET-services evolution; generative AI agents with safe SQL/NoSQL execution; n8n; Ionic app.",
     ),
     (
-        "Dez 2023 → Ago 2024",
-        "EOS · Organização e Sistemas",
-        "",
-        "Redução de até 70% no tempo de relatórios e consultas SQL Server; apps offline-first com .NET MAUI; APIs e aplicações Web em .NET para saneamento.",
-        "Up to 70% faster SQL Server reports and queries; offline-first .NET MAUI apps; .NET APIs and web apps.",
-    ),
-    (
-        "Nov 2023 → Dez 2023",
+        "Set 2024 → Dez 2024",
         "Blump",
         "",
         "Full Stack (PJ). 100% do fluxo de pedidos, faturamento e estoque automatizado via ERP Tiny; deploy de horas para minutos com CI/CD no Azure DevOps; .NET, Vue.js, n8n.",
         "Full Stack contractor. Fully automated order, billing and stock flow; deploys from hours to minutes.",
     ),
     (
-        "Set 2021 → Out 2023",
+        "Dez 2023 → Ago 2024",
+        "EOS · Organização e Sistemas",
+        "",
+        "Relatórios e consultas SQL Server de minutos para segundos; apps offline-first com .NET MAUI; APIs e aplicações Web em .NET para saneamento.",
+        "SQL Server reports and queries from minutes to seconds; offline-first .NET MAUI apps; .NET APIs and web apps.",
+    ),
+    (
+        "Jan 2021 → Out 2023",
         "Inovvati Tecnologia",
         "",
         "React, Next.js, APIs REST e GraphQL, modernização de sistemas legados .NET.",
