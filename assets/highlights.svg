@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Destaques: 6+ anos, -70% tempo de relatórios, 100% automação de pedidos, deploy de horas para minutos">
-<title>Destaques: 6+ anos, -70% tempo de relatórios, 100% automação de pedidos, deploy de horas para minutos</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Destaques: 6+ anos, relatórios SQL Server de minutos para segundos, 100% automação de pedidos, deploy de horas para minutos">
+<title>Destaques: 6+ anos, relatórios SQL Server de minutos para segundos, 100% automação de pedidos, deploy de horas para minutos</title>
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px}</style>
 <rect width="900" height="190" rx="12" fill="#0d1117"/>
 <rect x="0.5" y="0.5" width="899" height="189" rx="12" fill="none" stroke="#30363d"/>
@@ -17,9 +17,9 @@
 <text x="42.0" y="152" fill="#8b949e" font-size="12">sistemas críticos</text>
 <rect x="240.5" y="56" width="202.5" height="112" rx="8" fill="#161b22" stroke="#30363d"/>
 <rect x="240.5" y="56" width="3" height="112" rx="1.5" fill="#8A2BE2"/>
-<text x="258.5" y="92" fill="#a855f7" font-size="26" font-weight="700">-70%</text>
-<text x="258.5" y="112" fill="#3fb950" font-size="12">tempo</text>
-<text x="258.5" y="136" fill="#8b949e" font-size="12">relatórios e consultas</text>
+<text x="258.5" y="92" fill="#a855f7" font-size="26" font-weight="700">min → s</text>
+<text x="258.5" y="112" fill="#3fb950" font-size="12">relatórios</text>
+<text x="258.5" y="136" fill="#8b949e" font-size="12">e consultas</text>
 <text x="258.5" y="152" fill="#8b949e" font-size="12">SQL Server (EOS)</text>
 <rect x="457.0" y="56" width="202.5" height="112" rx="8" fill="#161b22" stroke="#30363d"/>
 <rect x="457.0" y="56" width="3" height="112" rx="1.5" fill="#8A2BE2"/>
