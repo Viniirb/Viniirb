@@ -281,7 +281,7 @@ def main() -> None:
     OUT_DIR.mkdir(exist_ok=True)
     for name, render in (("header", header), ("about", about), ("highlights", highlights), ("stack", stack), ("career", career), ("education", education)):
         path = OUT_DIR / f"{name}.svg"
-        path.write_text(render(), encoding="utf-8")
+        path.write_text(render() + "\n", encoding="utf-8")
         print(f"wrote {path.relative_to(OUT_DIR.parent)} ({path.stat().st_size} bytes)")
 
 
