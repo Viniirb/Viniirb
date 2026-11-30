@@ -48,6 +48,7 @@
 
 | Repositório | Descrição | Stack |
 |---|---|---|
+| [**mini-redis**](https://github.com/Viniirb/mini-redis) | — | `C#` |
 | [**portifolio**](https://github.com/Viniirb/portifolio) | Este repositório refere-se sobre a criação do meu portifólio profissional | `TypeScript` |
 | [**machinelearning**](https://github.com/Viniirb/machinelearning) | ML.NET is an open source and cross-platform machine learning framework for .NET. | `C#` |
 | [**neural-networks-from-scratch**](https://github.com/Viniirb/neural-networks-from-scratch) | Trilha educacional em português sobre redes neurais: do perceptron a CNNs, LSTMs e Transformers, com exemplos em Python e TensorFlow. | `Python` |
